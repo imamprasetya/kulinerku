@@ -1,0 +1,5 @@
+node_modules
+# Jauhkan berkas environment variables dari git
+.env
+
+

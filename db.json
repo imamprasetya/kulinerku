@@ -1,0 +1,63 @@
+{
+  "customers": [
+    {
+      "id": "b674febb-ba18-49c0-9cf5-aa5caf7c8e5d",
+      "name": "Imam Aji",
+      "email": "imam@example.com",
+      "phone": "+628987654321",
+      "createdAt": "2026-06-13T09:48:20.235Z"
+    },
+    {
+      "id": "5437c4f6-787b-4c0c-adca-d2961522d064",
+      "name": "Aji Imam",
+      "email": "aji@example.com",
+      "phone": "+628987654123",
+      "createdAt": "2026-06-13T10:21:38.001Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "9bb10b1e-5bb6-4b92-b397-8c3cf80929c8",
+      "customer_id": "5437c4f6-787b-4c0c-adca-d2961522d064",
+      "items": [
+        "Ayam Goreng",
+        "Es Teh"
+      ],
+      "total_price": 25000,
+      "createdAt": "2026-06-13T10:22:27.146Z"
+    },
+    {
+      "id": "e2cf23db-d6b1-459c-bf88-2249a1404f73",
+      "customer_id": "b674febb-ba18-49c0-9cf5-aa5caf7c8e5d",
+      "items": [
+        "Bebek Goreng",
+        "Tahu Tempe",
+        "Es Jeruk"
+      ],
+      "total_price": 50000,
+      "createdAt": "2026-06-13T10:24:43.889Z"
+    },
+    {
+      "id": "4bf78b60-cbb4-49fa-b6f5-8f19d7fb9dd6",
+      "customer_id": "b674febb-ba18-49c0-9cf5-aa5caf7c8e5d",
+      "items": [
+        "Ayam Bakar",
+        "Tahu Tempe",
+        "Jeruk Anget"
+      ],
+      "total_price": 40000,
+      "createdAt": "2026-06-13T10:25:57.877Z"
+    },
+    {
+      "id": "676187b4-ce1a-4573-9071-f693731db969",
+      "customer_id": "5437c4f6-787b-4c0c-adca-d2961522d064",
+      "items": [
+        "Lele Goreng",
+        "Es Jeruk",
+        "Tahu Tempe"
+      ],
+      "total_price": 35000,
+      "createdAt": "2026-06-13T10:55:18.314Z"
+    }
+  ]
+}
